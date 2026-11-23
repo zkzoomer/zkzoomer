@@ -63,11 +63,12 @@ def entry_html(entry: Mapping) -> str:
     location = entry.get("location")
     subtitle = entry.get("subtitle")
     dates = entry.get("dates")
-    top_meta = location or (dates if not subtitle else None)
-    top = f'<span class="meta">{inline(top_meta)}</span>' if top_meta else ""
+    date = f'<span class="meta date">{inline(dates)}</span>' if dates else ""
+    top = f'<span class="meta">{inline(location)}</span>' if location else ""
+    if not location and not subtitle:
+        top = date
     second = ""
     if subtitle or (location and dates):
-        date = f'<span class="meta">{inline(dates)}</span>' if dates else ""
         second = f'<p class="pair subtitle"><span>{inline(subtitle or "")}</span>{date}</p>'
     bullets = bullet_list(entry["bullets"]) if entry.get("bullets") else ""
     return (
@@ -86,7 +87,7 @@ def section_html(section: Mapping) -> str:
 def additional_html(additional: Mapping) -> str:
     notes = "".join(f"<p>{inline(note)}</p>" for note in additional["notes"])
     return f"""
-        <section class="additional-info">
+        <section>
           <h2>{escape(additional["heading"])}</h2>
           <hr>
           <div class="additional">

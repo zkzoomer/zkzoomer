@@ -1,12 +1,12 @@
 @page {
     size: 596pt 842pt;
-    margin: 46.5pt 54pt 50pt;
+    margin: 46.5pt 54pt 38pt;
 }
 
 body {
     margin: 0;
     color: #000;
-    font: 11pt/12.7pt Calibri;
+    font: 11pt/12.55pt Calibri;
     overflow-wrap: anywhere;
 }
 
@@ -44,10 +44,6 @@ section {
     margin-top: 6.85pt;
 }
 
-.summary + section {
-    margin-top: 7.8pt;
-}
-
 h2 {
     font-size: 12pt;
     letter-spacing: 0.85pt;
@@ -55,19 +51,14 @@ h2 {
 }
 
 hr {
-    margin: -2.5pt 0 9.45pt;
+    margin: -0.75pt 0 7.7pt;
     border: 0;
     border-top: 1pt solid #000;
     break-after: avoid;
 }
 
-.compact hr, .additional-info hr {
-    margin: -2.75pt 0 9.2pt;
-    border-top-width: 1.5pt;
-}
-
 .entry + .entry {
-    margin-top: 6.85pt;
+    margin-top: 5.5pt;
 }
 
 .compact .entry + .entry {
@@ -98,7 +89,7 @@ hr {
     text-align: right;
 }
 
-.subtitle {
+.subtitle, .date {
     font-weight: normal;
     font-style: italic;
 }
