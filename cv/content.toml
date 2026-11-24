@@ -1,9 +1,19 @@
 name = "Sergio Martínez"
 contact = "Spain | [sergio@zkzoomer.io](mailto:sergio@zkzoomer.io) | [**zkzoomer.io**](https://zkzoomer.io/) | [**github.com/zkzoomer**](https://github.com/zkzoomer) | [linkedin.com/in/sergiomartc](https://www.linkedin.com/in/sergiomartc/)"
-summary = "Backend and blockchain engineer with 3+ years of experience designing and building financial infrastructure, spanning smart contracts, distributed systems, and backend services. Experience with execution logic, database migrations, APIs, and end-to-end integration across complex codebases. Background in lending, collateral management, and settlement workflows, with an emphasis on correctness and maintainability."
+summary = "Rust backend and blockchain protocol engineer with 3+ years building financial infrastructure. At Matter Labs, I led ZKsync’s v29 interoperability upgrade, spanning smart contracts and backend services. At Term Structure, I built a zkVM execution engine for fixed-rate lending and onchain settlement. I design distributed systems with an emphasis on correctness and maintainability. Currently developing frontier coding-agent evaluations, automating task discovery and validation."
 
 [[sections]]
 heading = "Professional Experience"
+
+[[sections.entries]]
+title = "AI Trainer (Software Engineering Evaluation) at Micro1"
+location = "Remote"
+subtitle = "Contractor"
+dates = "Sep 2026 – Present"
+bullets = [
+    "Designing vulnerability remediation tasks and automated tests to train and evaluate frontier AI models.",
+    "Building and deploying a multi-agent pipeline to automate task discovery, generation, and validation."
+]
 
 [[sections.entries]]
 title = "Senior Protocol Engineer at Matter Labs"
@@ -12,10 +22,10 @@ subtitle = "Engineering Team, Rust/Backend Infrastructure"
 dates = "Mar 2025 – Jul 2026"
 bullets = [
     "Led ZKsync v29 interoperability upgrade delivery, coordinating Rust backend and smart contract changes.",
-    "Implemented Rust execution and state logic for protocol upgrades, including integration testing.",
-    "Implemented backward-compatible DB schema changes across storage, sync., execution, and API layers.",
-    "Broke upgrade branches into focused PRs, improving code review, integration tests, and release reliability.",
-    "Open source PRs: server [**#4221**](https://github.com/matter-labs/zksync-era/pull/4221), [**#4730**](https://github.com/matter-labs/zksync-era/pull/4730), [**#4769**](https://github.com/matter-labs/zksync-era/pull/4769), [**#4756**](https://github.com/matter-labs/zksync-era/pull/4756), [**#4608**](https://github.com/matter-labs/zksync-era/pull/4608); contract contributions on: [**#1419**](https://github.com/matter-labs/era-contracts/pull/1419), [**#1947**](https://github.com/matter-labs/era-contracts/pull/1947).",
+    "Implemented Rust execution and state logic for protocol upgrades, including integration testing. [PR⤴](https://github.com/matter-labs/zksync-era/pull/4769)",
+    "Added backward-compatible DB schema changes across storage, synchronization, execution, and APIs. [PR⤴](https://github.com/matter-labs/zksync-era/pull/4756)",
+    "Split upgrade branches into focused PRs, improving review, integration tests, and release reliability. [PR⤴](https://github.com/matter-labs/zksync-era/pull/4221)",
+    "Added v31 server support across node, CLI, and CI, with gateway migration and upgrade tests. [PR⤴](https://github.com/matter-labs/zksync-era/pull/4608)",
 ]
 
 [[sections.entries]]
@@ -80,14 +90,6 @@ bullets = [
 
 [[sections]]
 heading = "Selected Projects, Grants & Recognition"
-compact = true
-
-[[sections.entries]]
-title = "Micro1 Expert, AI Trainer"
-dates = "Sep 2026 (Ongoing)"
-bullets = [
-    "Contractor designing vulnerability remediation tasks and automated tests to train and evaluate AI models.",
-]
 
 [[sections.entries]]
 title = "Selected Participant, Succinct ZK Residency"
