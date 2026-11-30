@@ -1,6 +1,6 @@
 name = "Sergio Martínez"
 contact = "Spain | [sergio@zkzoomer.io](mailto:sergio@zkzoomer.io) | [**zkzoomer.io**](https://zkzoomer.io/) | [**github.com/zkzoomer**](https://github.com/zkzoomer) | [linkedin.com/in/sergiomartc](https://www.linkedin.com/in/sergiomartc/)"
-summary = "Rust backend and blockchain protocol engineer with 3+ years building financial infrastructure. At Matter Labs, I led ZKsync’s v29 interoperability upgrade, spanning smart contracts and backend services. At Term Structure, I built a zkVM execution engine for fixed-rate lending and onchain settlement. I design distributed systems with an emphasis on correctness and maintainability. Currently developing frontier coding-agent evaluations, automating task discovery and validation."
+summary = "Blockchain protocol engineer with 3+ years building financial infrastructure across Solidity and Rust. At Matter Labs, I led ZKsync’s v29 interoperability upgrade, spanning smart contracts and backend services. At Term Structure, I built a zkVM execution engine for fixed-rate lending and onchain settlement. I design distributed systems with an emphasis on correctness and maintainability. Currently developing frontier coding-agent evaluations, automating task discovery and validation."
 
 [[sections]]
 heading = "Professional Experience"
@@ -76,7 +76,7 @@ location = "Toulouse, France"
 subtitle = "MSc in Aerospace Engineering. Major: Embedded Systems"
 dates = "2021 – 2023"
 bullets = [
-    "Researched ZK-based scaling solutions for embedded blockchains, published as an IEEE paper. [Link⤴](https://ieeexplore.ieee.org/document/10316965)",
+    "Published IEEE research on verifiable transaction flow control for zk-rollups. [Paper⤴](https://ieeexplore.ieee.org/document/10316965)",
 ]
 
 [[sections.entries]]
@@ -112,14 +112,14 @@ languages = [
     "French B1",
 ]
 notes = [
-    "**Regulatory Awareness:** AML/CFT, MiCA, DORA",
+    "**Programming:** Rust, Solidity, Yul, TypeScript, Python",
     "**Tools:** Git, Docker, Linux, CI/CD",
 ]
 skills_heading = "Technical Skills:"
 skills = [
-    "Rust, Python, TypeScript, Solidity",
+    "EVM, Foundry, Hardhat, fork and upgrade testing",
     "Tokio, async Rust, PostgreSQL, SQL, RPC APIs",
     "Database migrations, persistence, integration tests",
-    "Distributed systems, state machines, settlement",
-    "Digital assets, DLT, Ethereum/EVM, DeFi, ZK",
+    "DeFi lending, collateral, onchain settlement",
+    "Ethereum, digital assets, DLT, ZK, interoperability",
 ]
